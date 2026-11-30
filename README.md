@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 0000 0101 1101 0000
 
-<!--
-**Lukagggvp/Lukagggvp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <h1>Ropyxa (Me)</h1>
+  <p>Software Engineering & (Junior) Low-Level Development</p>
+</div>
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Languages   : C++20, Python, Lua, PDX-script, KubeJS
+- Tooling     : Git, CMake, Ghidra
+
+### 📌 Focus & Interests
+
+- 🧩 Minecraft, Terraria, Hoi4, Mindustry modding
