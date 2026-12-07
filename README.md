@@ -2,14 +2,10 @@
 
 <div align="center">
   <h1>Ropyxa (Me)</h1>
-  <p>Software Engineering & (Junior) Low-Level Development</p>
+  <p>Software Engineering</p>
 </div>
 
-### 🛠 Tech Stack
-
-- Languages   : C++20, Python, Lua, PDX-script, KubeJS
-- Tooling     : Git, CMake, Ghidra
-
-### 📌 Focus & Interests
-
-- 🧩 Minecraft, Terraria, Hoi4, Mindustry modding
+### 🤓 Knowledge Stack
+- Base syntax 100%/100%
+- Some useless shit 100%/100%
+- Middle level knowledge 0%/100%
